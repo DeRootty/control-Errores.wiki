@@ -1,4 +1,4 @@
-==Introduccion==
+Introduccion
 El objetivo del control de errores, es crear una centralizacion de la dinamica general del sitio. Mediante el firmado de cada lugar en la navegacion, se certifica el contenido y el motor solo sirve aquello que tiene instanciado. De establecerse una excepcion, pueda ser por dos conceptos nuevos que he dimensionado, uno hace referencia al procesado del script, alertando de la posibilidad de un XSS y el otro hace referencia al estado del trafico, alertando de un posible MIM (Man In The Middle). Hay que decir que no es un proceso especializado en la deteccion de este tipo de actividad maliciosa, sino que contempla como una de las muchas posibilidades de un error tipo 600 o 700, que son las dos nuevas categorias que he dimensionado.
 
 Estoy aislando el codigo para subirlo en formato API y que quede disponible para quien quiera usarlo o contribuir con sus aportes en la mejora del codigo.
