@@ -10,14 +10,14 @@ La tecnica que uso, es un arbol de navegacion en php, el cual no hace referencia
 Es por lo tanto, una fraccion importante dentro del concepto de modelado de la logica, pues toda solicitud pasara por el motor de dinamismo, obteniendo si la solicitud hace referencia a una pagina firmada o por el contrario, se sale de lo normal (errores 600 y 700).
 
 El arbol del controlador, es como sigue:
-A/index.php
-D/mydata
-D/hooks
-D/forms
-D/Dinamica
-D/assets
-D/admin
-D/apps
+* A/index.php
+* D/mydata
+* D/hooks
+* D/forms
+* D/Dinamica
+* D/assets
+* D/admin
+* D/apps
 
 No quiero cargar mucho mas el esquema, pero para que se entienda la coherencia:
 - mydata es donde estan todos los datos y la logica entre el modelo y la visualizacion. Osea, es donde preparo los archivos en formato JSON para que la parte front los renderice a su gusto.
