@@ -10,3 +10,25 @@ La tecnica que uso, es un arbol de navegacion en php, el cual no hace referencia
 Es por lo tanto, una fraccion importante dentro del concepto de modelado de la logica, pues toda solicitud pasara por el motor de dinamismo, obteniendo si la solicitud hace referencia a una pagina firmada o por el contrario, se sale de lo normal (errores 600 y 700).
 
 El arbol del controlador, es como sigue:
+A/index.php
+D/mydata
+D/hooks
+D/forms
+D/Dinamica
+D/assets
+D/admin
+D/apps
+
+No quiero cargar mucho mas el esquema, pero para que se entienda la coherencia:
+- mydata es donde estan todos los datos y la logica entre el modelo y la visualizacion. Osea, es donde preparo los archivos en formato JSON para que la parte front los renderice a su gusto.
+- hooks es donde se establecen las seguridades para el intercambio de datos dentro de la logica modelo controlador.
+- forms se gestiona la logica de formulario unico.
+- Dinamica es donde se centralizan todas las peticiones de navegacion y el estado de la peticion de pagina. Hay tres conceptos: 
+  *Entorno
+  *Fallo
+  *Seguridad
+- assets se declaran las extensiones de las cuales se valdra el cliente y el servidor en caso de necesitar acceder a terceros.
+- admin esta toda la logica del back end
+- apps damos de alta las aplicaciones que se beneficiaran de esta gestion de navegacion.
+
+Decir que, se segue un esquema de gerarquias, asi, el index.php que esta en el raiz, es el archivo root, cualquier objeto o funcion que se declare en ese archivo, tendra repercusiones absolutas, no obstante se somete a las directrices de la seguridad. Lo absoluto es en relacion al MVC.
