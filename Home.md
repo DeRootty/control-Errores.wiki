@@ -31,4 +31,4 @@ No quiero cargar mucho mas el esquema, pero para que se entienda la coherencia:
 - admin esta toda la logica del back end
 - apps damos de alta las aplicaciones que se beneficiaran de esta gestion de navegacion.
 
-Decir que, se segue un esquema de gerarquias, asi, el index.php que esta en el raiz, es el archivo root, cualquier objeto o funcion que se declare en ese archivo, tendra repercusiones absolutas, no obstante se somete a las directrices de la seguridad. Lo absoluto es en relacion al MVC.
+Decir que, se sigue un esquema de jerarquias, asi, el index.php que esta en el raiz, es el archivo root, cualquier objeto o funcion que se declare en ese archivo, tendra repercusiones absolutas, no por su ruta, sino por su logica y no obstante se somete a las directrices de la seguridad. Lo absoluto es en relacion al MVC.
